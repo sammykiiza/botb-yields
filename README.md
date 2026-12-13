@@ -11,4 +11,4 @@ Sources: FRED (USD), ECB (EUR), Bank of England (GBP), Japan Ministry of Finance
 Swiss National Bank (CHF — its daily series stopped in July 2025, so CHF is empty for now),
 Bank of Canada (CAD), Reserve Bank of Australia (AUD).
 
-The bot reads `https://raw.githubusercontent.com/sammykiiza/botb-yields/main/yields.csv`.
+The bot reads `https://raw.githubusercontent.com/sammykiiza/botb-yields/master/yields.csv`.
