@@ -1,8 +1,8 @@
-updated 2026-12-16 21:51 UTC
-USD: ok (273 days, last 2026-12-15)
-EUR: ok (280 days, last 2026-12-15)
-GBP: ok (11 days, last 2026-12-15)
-JPY: ok (266 days, last 2026-12-15)
+updated 2026-12-17 21:51 UTC
+USD: ok (274 days, last 2026-12-16)
+EUR: ok (280 days, last 2026-12-16)
+GBP: ok (12 days, last 2026-12-16)
+JPY: ok (266 days, last 2026-12-16)
 CHF: ok (0 days, last -)
-CAD: ok (273 days, last 2026-12-15)
-AUD: ok (274 days, last 2026-12-09)
+CAD: ok (274 days, last 2026-12-16)
+AUD: ok (273 days, last 2026-12-09)
